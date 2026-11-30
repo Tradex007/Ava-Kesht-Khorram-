@@ -305,7 +305,7 @@
 
   /* ---------- init ---------- */
   var h = location.hash.slice(1);
-  applyLang(D[h] ? h : "en");
+  applyLang(D[h] ? h : "fa");
   var rt; addEventListener("resize", function () { clearTimeout(rt); rt = setTimeout(layoutPin, 150); });
   addEventListener("load", layoutPin);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(layoutPin);
